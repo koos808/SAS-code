@@ -1,0 +1,180 @@
+                                                   The Jenner System               05:16 Monday, December 28, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: emath                                                
+
+                                         Number of Observations Read        10
+                                         Number of Observations Used        10
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  1384.22522  1384.22522     20.12    0.0020
+                         Error                   8   550.27478    68.78435                    
+                         Corrected Total         9  1934.50000                                
+
+                               Root MSE             8.29363    R-Square            0.7155
+                               Dependent Mean      75.50000    Adj R-Sq            0.6800
+                               Coeff Var           10.98494
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1   41.51448   8.01704      5.18    0.0008
+                              math              1    0.74043   0.16505      4.49    0.0020
+
+                                                   The Jenner System               05:16 Monday, December 28, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: emath                                                
+
+                                         Number of Observations Read        10
+                                         Number of Observations Used        10
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  1384.22522  1384.22522     20.12    0.0020
+                         Error                   8   550.27478    68.78435                    
+                         Corrected Total         9  1934.50000                                
+
+                               Root MSE             8.29363    R-Square            0.7155
+                               Dependent Mean      75.50000    Adj R-Sq            0.6800
+                               Coeff Var           10.98494
+
+                                                  Parameter Estimates                            
+
+                                            Parameter  Standard                      Standardized
+                       Variable         DF   Estimate     Error   t Value  Pr > |t|      Estimate
+                       ---------  --------  ---------  --------  --------  --------  ------------
+                       Intercept         1   41.51448   8.01704      5.18    0.0008             0
+                       math              1    0.74043   0.16505      4.49    0.0020       0.84590
+
+                                                   The Jenner System               05:16 Monday, December 28, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: emath                                                
+
+                                         Number of Observations Read        10
+                                         Number of Observations Used        10
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  1384.22522  1384.22522     20.12    0.0020
+                         Error                   8   550.27478    68.78435                    
+                         Corrected Total         9  1934.50000                                
+
+                               Root MSE             8.29363    R-Square            0.7155
+                               Dependent Mean      75.50000    Adj R-Sq            0.6800
+                               Coeff Var           10.98494
+
+                                                  Parameter Estimates                                
+
+                                       Parameter  Standard                                           
+                  Variable         DF   Estimate     Error   t Value  Pr > |t|  95% Confidence Limits
+                  ---------  --------  ---------  --------  --------  --------  ----------  ---------
+                  Intercept         1   41.51448   8.01704      5.18    0.0008    23.02714   60.00181
+                  math              1    0.74043   0.16505      4.49    0.0020     0.35981    1.12104
+
+                                                   The Jenner System               05:16 Monday, December 28, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: emath                                                
+
+                                         Number of Observations Read        10
+                                         Number of Observations Used        10
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  1384.22522  1384.22522     20.12    0.0020
+                         Error                   8   550.27478    68.78435                    
+                         Corrected Total         9  1934.50000                                
+
+                               Root MSE             8.29363    R-Square            0.7155
+                               Dependent Mean      75.50000    Adj R-Sq            0.6800
+                               Coeff Var           10.98494
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1   41.51448   8.01704      5.18    0.0008
+                              tenmath           1    0.07404   0.01651      4.49    0.0020
+
+                                                   The Jenner System               05:16 Monday, December 28, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: tenemath                                              
+
+                                         Number of Observations Read        10
+                                         Number of Observations Used        10
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF   Squares      Square   F Value    Pr > F
+                          ---------------  --------  --------  ----------  --------  --------
+                          Model                   1    138423      138423     20.12    0.0020
+                          Error                   8     55027  6878.43479                    
+                          Corrected Total         9    193450                                
+
+                               Root MSE            82.93633    R-Square            0.7155
+                               Dependent Mean     755.00000    Adj R-Sq            0.6800
+                               Coeff Var           10.98494
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1  415.14476  80.17045      5.18    0.0008
+                              math              1    7.40425   1.65053      4.49    0.0020
+
+                                                   The Jenner System               05:16 Monday, December 28, 2026     6
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: tenemath                                              
+
+                                         Number of Observations Read        10
+                                         Number of Observations Used        10
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF   Squares      Square   F Value    Pr > F
+                          ---------------  --------  --------  ----------  --------  --------
+                          Model                   1    138423      138423     20.12    0.0020
+                          Error                   8     55027  6878.43479                    
+                          Corrected Total         9    193450                                
+
+                               Root MSE            82.93633    R-Square            0.7155
+                               Dependent Mean     755.00000    Adj R-Sq            0.6800
+                               Coeff Var           10.98494
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1  415.14476  80.17045      5.18    0.0008
+                              tenmath           1    0.74043   0.16505      4.49    0.0020
+

@@ -1,0 +1,88 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data sample;
+5          input subject math emath @@;
+6          cards;
+10         ;
+11         run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.SAMPLE has 10 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+12
+13         proc reg data=sample;
+14         model emath=math;
+15         output out=o1 p=predmath r=residual;
+16         run;
+17
+18
+19         proc reg data=o1;
+NOTE: The data set WORK.O1 has 10 observations and 5 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20         model emath=math/STB;
+21         run;
+22
+23         proc reg data=o1;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24         model emath=math/CLB;
+25         run;
+26
+27         data o2;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28         set o1;
+29         tenmath=10*math;
+30         tenemath=10*emath;
+31         run;
+
+NOTE: There were 10 observations read from the data set WORK.O1.
+NOTE: The data set WORK.O2 has 10 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+32
+33         proc reg data=o2;
+34         model emath=tenmath;
+35         run;
+36
+37         proc reg data=o2;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38         model tenemath=math;
+39         run;
+40
+41         proc reg data=o2;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42         model tenemath=tenmath;
+43
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

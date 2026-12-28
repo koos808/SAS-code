@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_mcnemar_exact",
+  "source_file": "Example SAS Code.sas",
+  "source_blob_sha": "d726277441731b0f0b03a1769dca130cb348b706",
+  "source_commit": "4b39c53ce4a247b1d82449c0369f5a1f6fe89567",
+  "notes": "Statements from the lecture script; analysis steps unchanged, inline data kept"
+}

@@ -1,0 +1,179 @@
+                                                   The Jenner System               05:16 Monday, December 28, 2026     1
+
+                                             Obs    gender    age    super
+
+                                               1      M        23      40
+                                               2      M        64      88
+                                               3      M        66     110
+                                               4      M        31      86
+                                               5      M        55     137
+                                               6      M        48      78
+                                               7      M        58     111
+                                               8      M        31      88
+                                               9      M        27      80
+                                              10      M        25      86
+                                              11      M        20      80
+                                              12      M        32      47
+                                              13      M        63     106
+                                              14      M        23      65
+                                              15      M        62      74
+                                              16      M        43      66
+                                              17      M        43      79
+                                              18      M        36      58
+                                              19      M        67     123
+                                              20      M        27      87
+                                              21      M        29      88
+                                              22      M        48      90
+                                              23      M        63      56
+                                              24      M        27      73
+                                              25      M        19     112
+                                              26      M        59     110
+                                              27      M        65     118
+                                              28      M        26      52
+                                              29      M        53     106
+                                              30      M        42      67
+                                              31      M        60      57
+                                              32      F        30      66
+                                              33      F        25      69
+                                              34      F        40      65
+                                              35      F        38      52
+                                              36      F        57      84
+                                              37      F        33      86
+                                              38      F        23      35
+                                              39      F        42     116
+                                              40      F        49      76
+                                              41      F        35      55
+                                              42      F        49      73
+                                              43      F        44      89
+                                              44      F        50     127
+                                              45      F        60      87
+                                              46      F        63     142
+                                              47      F        47      77
+                                              48      F        23      76
+                                              49      F        27      58
+                                              50      F        36      91
+                                              51      F        48     107
+                                              52      F        23      98
+                                              53      F        74     128
+                                              54      F        44      84
+                                              55      F        56     146
+                                              56      F        53      75
+                                              57      F        37     120
+                                              58      F        41      80
+                                              59      F        41      82
+                                              60      F        57     123
+
+                                                   The Jenner System               05:16 Monday, December 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              gender    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              M               31       51.67            31        51.67
+                              F               29       48.33            60       100.00
+
+
+                                                  Binomial Proportion
+                                                       gender = M
+
+                                      Proportion (P)                       0.5167
+                                      ASE                                  0.0645
+                                      95% Lower Conf Limit                 0.3902
+                                      95% Upper Conf Limit                 0.6431
+
+                                                   Exact Conf Limits
+
+                                      95% Lower Conf Limit                 0.3839
+                                      95% Upper Conf Limit                 0.6477
+
+                                              Test of H0: Proportion = 0.5
+
+                                            ASE under H0              0.0645
+                                            Z                         0.2582
+                                            One-sided Pr >  Z         0.3981
+                                            Two-sided Pr > |Z|        0.7963
+
+                                                       Exact Test
+
+                                      One-sided Pr >=  P                   0.4487
+                                      Two-sided = 2 * One-sided            0.8974
+
+                                                    Sample Size = 60
+
+                                                   The Jenner System               05:16 Monday, December 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              gender    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              F               29       48.33            29        48.33
+                              M               31       51.67            60       100.00
+
+
+                                                  Binomial Proportion
+                                                       gender = F
+
+                                      Proportion (P)                       0.4833
+                                      ASE                                  0.0645
+                                      95% Lower Conf Limit                 0.3569
+                                      95% Upper Conf Limit                 0.6098
+
+                                                   Exact Conf Limits
+
+                                      95% Lower Conf Limit                 0.3523
+                                      95% Upper Conf Limit                 0.6161
+
+                                              Test of H0: Proportion = 0.5
+
+                                            ASE under H0              0.0645
+                                            Z                        -0.2582
+                                            One-sided Pr <  Z         0.3981
+                                            Two-sided Pr > |Z|        0.7963
+
+                                                       Exact Test
+
+                                      One-sided Pr <=  P                   0.4487
+                                      Two-sided = 2 * One-sided            0.8974
+
+                                                    Sample Size = 60
+
+                                                   The Jenner System               05:16 Monday, December 28, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                               party    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                               Repub         407       53.20           407        53.20
+                               Demo          358       46.80           765       100.00
+
+
+                                                  Binomial Proportion
+                                                     party = Repub
+
+                                      Proportion (P)                       0.5320
+                                      ASE                                  0.0180
+                                      95% Lower Conf Limit                 0.4967
+                                      95% Upper Conf Limit                 0.5674
+
+                                                   Exact Conf Limits
+
+                                      95% Lower Conf Limit                 0.4959
+                                      95% Upper Conf Limit                 0.5679
+
+                                              Test of H0: Proportion = 0.5
+
+                                            ASE under H0              0.0181
+                                            Z                         1.7716
+                                            One-sided Pr >  Z         0.0382
+                                            Two-sided Pr > |Z|        0.0765
+
+                                                       Exact Test
+
+                                      One-sided Pr >=  P                   0.0413
+                                      Two-sided = 2 * One-sided            0.0826
+
+                                                   Sample Size = 765
+

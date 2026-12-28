@@ -1,0 +1,82 @@
+                                                   The Jenner System               05:16 Monday, December 28, 2026     1
+
+                                  Obs    student    SAT    Finalexam    Xrank    Yrank
+
+                                    1        1      595        68         4.0      1.0
+                                    2        2      520        55         8.0      7.0
+                                    3        3      715        65         1.0      2.0
+                                    4        4      405        42        14.0     12.0
+                                    5        5      680        64         2.0      3.0
+                                    6        6      490        45        11.0     10.0
+                                    7        7      565        56         6.5      5.5
+                                    8        8      580        59         5.0      4.0
+                                    9        9      615        56         3.0      5.5
+                                   10       10      435        42        13.0     12.0
+                                   11       11      440        38        12.0     14.0
+                                   12       12      515        50         9.0      9.0
+                                   13       13      380        37        15.0     15.0
+                                   14       14      510        42        10.0     12.0
+                                   15       15      565        53         6.5      8.0
+
+                                                   The Jenner System               05:16 Monday, December 28, 2026     2
+
+                                                   The CORR Procedure
+
+                               5  Variables:  student  SAT      Finalexam Xrank    Yrank
+
+
+                                                   Simple Statistics
+
+                    Variable          N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                    student          15     8.00000     4.47214   120.00000     1.00000    15.00000
+                    SAT              15   534.00000    96.53275        8010   380.00000   715.00000
+                    Finalexam        15    51.46667    10.10563   772.00000    37.00000    68.00000
+                    Xrank            15     8.00000     4.46814   120.00000     1.00000    15.00000
+                    Yrank            15     8.00000     4.45213   120.00000     1.00000    15.00000
+
+
+                                       Pearson Correlation Coefficients, N = 15
+                                              Prob > |r| under H0: Rho=0
+
+                                    student           SAT     Finalexam         Xrank         Yrank
+
+                    student         1.00000      -0.37807      -0.59269       0.39321       0.60628
+                                                   0.1647        0.0199        0.1471        0.0166
+
+                    SAT            -0.37807       1.00000       0.90296      -0.98451      -0.90579
+                                     0.1647                      <.0001        <.0001        <.0001
+
+                    Finalexam      -0.59269       0.90296       1.00000      -0.93254      -0.99384
+                                     0.0199        <.0001                      <.0001        <.0001
+
+                    Xrank           0.39321      -0.98451      -0.93254       1.00000       0.93448
+                                     0.1471        <.0001        <.0001                      <.0001
+
+                    Yrank           0.60628      -0.90579      -0.99384       0.93448       1.00000
+                                     0.0166        <.0001        <.0001        <.0001
+                                                   The Jenner System               05:16 Monday, December 28, 2026     3
+
+                                                   The CORR Procedure
+
+                                             2  Variables:  Xrank    Yrank
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev      Median     Minimum     Maximum
+
+                     Xrank           15     8.00000     4.46814     8.00000     1.00000    15.00000
+                     Yrank           15     8.00000     4.45213     8.00000     1.00000    15.00000
+
+
+                                       Spearman Correlation Coefficients, N = 15
+                                              Prob > |r| under H0: Rho=0
+
+                                                         Xrank         Yrank
+
+                                           Xrank       1.00000       0.93448
+                                                                      <.0001
+
+                                           Yrank       0.93448       1.00000
+                                                        <.0001

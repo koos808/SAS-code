@@ -1,0 +1,97 @@
+                                                   The Jenner System               05:16 Monday, December 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                               Table of faculty by policy
+
+                                          faculty     policy
+
+                                          Frequency|
+                                          Expected |
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |nosuppor|support |  Total
+                                          ---------+--------+--------+
+                                          nonten   |     13 |     82 |     95
+                                                   |   15.2 |   79.8 |
+                                                   |   6.50 |  41.00 |  47.50
+                                                   |  13.68 |  86.32 |
+                                                   |  40.63 |  48.81 |
+                                          ---------+--------+--------+
+                                          tenured  |     19 |     86 |    105
+                                                   |   16.8 |   88.2 |
+                                                   |   9.50 |  43.00 |  52.50
+                                                   |  18.10 |  81.90 |
+                                                   |  59.38 |  51.19 |
+                                          ---------+--------+--------+
+                                          Total          32      168      200
+                                                      16.00    84.00   100.00
+
+
+                                       Statistics for Table of faculty by policy
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      0.7220    0.3955
+                                 Likelihood Ratio Chi-Square    1      0.7267    0.3939
+                                 Continuity Adj. Chi-Square     1      0.4311    0.5114
+                                 Mantel-Haenszel Chi-Square     1      0.7184    0.3967
+                                 Phi Coefficient                      -0.0601
+                                 Contingency Coefficient               0.0600
+                                 Cramer's V                           -0.0601
+
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Cell (1,1) Frequency (F)        13
+                                           Left-sided Pr <= F          0.2564
+                                           Right-sided Pr >= F         0.8515
+
+                                           Table Probability (P)       0.1079
+                                           Two-sided Pr <= P           0.4435
+
+                                                   Sample Size = 200
+
+                                                   The Jenner System               05:16 Monday, December 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                              Table of faculty by benefit
+
+                                 faculty     benefit
+
+                                 Frequency|
+                                 Expected |
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |disabili|hospital|medical |retireme|  Total
+                                 ---------+--------+--------+--------+--------+
+                                 nonten   |      9 |     44 |     20 |     22 |     95
+                                          |  12.35 |   24.7 |   15.2 |  42.75 |
+                                          |   4.50 |  22.00 |  10.00 |  11.00 |  47.50
+                                          |   9.47 |  46.32 |  21.05 |  23.16 |
+                                          |  34.62 |  84.62 |  62.50 |  24.44 |
+                                 ---------+--------+--------+--------+--------+
+                                 tenured  |     17 |      8 |     12 |     68 |    105
+                                          |  13.65 |   27.3 |   16.8 |  47.25 |
+                                          |   8.50 |   4.00 |   6.00 |  34.00 |  52.50
+                                          |  16.19 |   7.62 |  11.43 |  64.76 |
+                                          |  65.38 |  15.38 |  37.50 |  75.56 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          26       52       32       90      200
+                                             13.00    26.00    16.00    45.00   100.00
+
+
+                                       Statistics for Table of faculty by benefit
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3     52.5270    <.0001
+                                 Likelihood Ratio Chi-Square    3     56.1205    <.0001
+                                 Mantel-Haenszel Chi-Square     1     18.1117    <.0001
+                                 Phi Coefficient                       0.5125
+                                 Contingency Coefficient               0.4561
+                                 Cramer's V                            0.5125
+
+                                                   Sample Size = 200
+
