@@ -1,0 +1,75 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data example1;
+5          input gender$ age super;
+6          cards;
+67         ;
+68         run;
+
+NOTE: The data set WORK.EXAMPLE1 has 60 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+69
+70         proc print data=example1;
+71         run;
+
+NOTE: There were 60 observations read from the data set WORK.EXAMPLE1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+72
+73         proc freq data=example1 order=data;
+74         exact binomial;
+75         tables gender/alpha=0.05;
+76         run;
+NOTE: There were 60 observations read from the data set WORK.EXAMPLE1.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+77
+78         proc freq data=example1;
+79         exact binomial;
+80         tables gender/alpha=0.05;
+81         run;
+NOTE: There were 60 observations read from the data set WORK.EXAMPLE1.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+82
+83         data example2;
+84         input party $ count;
+85         cards;
+88         ;
+89         run;
+
+NOTE: The data set WORK.EXAMPLE2 has 2 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90
+91         proc freq data=example2 order=data;
+92         weight count;
+93         exact binomial;
+94         tables party/alpha=0.05;
+95         run;
+NOTE: There were 2 observations read from the data set WORK.EXAMPLE2.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+96
+97

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-28T05:16:53.600780Z",
+  "_captured_run_id": "r_e4185fa66fd04c799271272841d8ee53",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROCEDURE REG used (Total process time):",
+    "NOTE: PROCEDURE REG used (Total process time):",
+    "NOTE: PROCEDURE REG used (Total process time):",
+    "NOTE: There were 10 observations read from the data set WORK.O1."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

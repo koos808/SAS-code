@@ -1,0 +1,94 @@
+                                                   The Jenner System               05:16 Monday, December 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                  Table of pre by post
+
+                                          pre       post
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |fav     |unfav   |  Total
+                                          ---------+--------+--------+
+                                          fav      |      6 |      2 |      8
+                                                   |  15.79 |   5.26 |  21.05
+                                                   |  75.00 |  25.00 |
+                                                   |  30.00 |  11.11 |
+                                          ---------+--------+--------+
+                                          unfav    |     14 |     16 |     30
+                                                   |  36.84 |  42.11 |  78.95
+                                                   |  46.67 |  53.33 |
+                                                   |  70.00 |  88.89 |
+                                          ---------+--------+--------+
+                                          Total          20       18       38
+                                                      52.63    47.37   100.00
+
+
+                                          Statistics for Table of pre by post
+
+
+                                                     McNemar's Test
+
+                                                                              Exact
+                                     Chi-Square       DF   Pr > ChiSq   Pr >= ChiSq
+                                     ----------------------------------------------
+                                         9.0000        1       0.0027        0.0042
+
+
+                                                Simple Kappa Coefficient
+
+                                                   Standard
+                                    Estimate          Error     95% Confidence Limits
+                                  ---------------------------------------------------
+                                      0.1828         0.1243      -0.0609       0.4265
+
+                                                    Sample Size = 38
+
+                                                   The Jenner System               05:16 Monday, December 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                  Table of pre by post
+
+                                          pre       post
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |no      |yes     |  Total
+                                          ---------+--------+--------+
+                                          no       |     15 |     26 |     41
+                                                   |  17.65 |  30.59 |  48.24
+                                                   |  36.59 |  63.41 |
+                                                   |  28.85 |  78.79 |
+                                          ---------+--------+--------+
+                                          yes      |     37 |      7 |     44
+                                                   |  43.53 |   8.24 |  51.76
+                                                   |  84.09 |  15.91 |
+                                                   |  71.15 |  21.21 |
+                                          ---------+--------+--------+
+                                          Total          52       33       85
+                                                      61.18    38.82   100.00
+
+
+                                          Statistics for Table of pre by post
+
+
+                                                     McNemar's Test
+
+                                                                              Exact
+                                     Chi-Square       DF   Pr > ChiSq   Pr >= ChiSq
+                                     ----------------------------------------------
+                                         1.9206        1       0.1658        0.2074
+
+
+                                                Simple Kappa Coefficient
+
+                                                   Standard
+                                    Estimate          Error     95% Confidence Limits
+                                  ---------------------------------------------------
+                                     -0.4707         0.0942      -0.6553      -0.2862
+
+                                                    Sample Size = 85
+

@@ -1,0 +1,55 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          Data dependent;
+5          input pre $ post $ F @@;
+6          cards;
+9          ;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.DEPENDENT has 4 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+10         proc freq data=dependent;
+11         weight F;
+12         Table pre*post;
+13         Exact Mcnem;
+14         run;
+NOTE: There were 4 observations read from the data set WORK.DEPENDENT.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15
+16
+17         Data lec8_6;
+18         input pre $ post $ F @@;
+19         cards;
+22         ;
+23
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.LEC8_6 has 4 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24         proc freq data=lec8_6;
+25         weight F;
+26         Table pre*post;
+27         Exact Mcnem;
+28         run;
+NOTE: There were 4 observations read from the data set WORK.LEC8_6.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29
+30
